@@ -1,4 +1,4 @@
-# RentRoll 🏠
+# RentRoll 
 ### A modern property management dashboard for independent landlords
 
 RentRoll replaces the Excel spreadsheet. Landlords can manage their properties, track tenants, log monthly payments, and instantly see who has paid and who hasn't all from one secure dashboard.
@@ -157,4 +157,4 @@ The app will be running at `http://localhost:5173`
 
 ## Author
 
-**Tiya** — [GitHub](https://github.com/TiyaAgr)
+**Tiya Agrawal** — [GitHub](https://github.com/TiyaAgr)
