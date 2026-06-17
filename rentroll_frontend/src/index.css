@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #e2e8ec; 
+  color: #0f172a; 
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
